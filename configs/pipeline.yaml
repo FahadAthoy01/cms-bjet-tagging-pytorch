@@ -1,0 +1,21 @@
+data:
+  url: "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16NanoAODv9/TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/NANOAODSIM/106X_mcRun2_asymptotic_v17-v1/120000/089E6E3A-DFD1-7148-BD6F-F611D22A1B62.root"
+  tree_name: "Events"
+  max_events: 80000
+  step_size: 20000
+  output_parquet: "data/cms_ttbar_jets.parquet"
+  jet_pt_min: 25.0
+  jet_abs_eta_max: 2.4
+  jet_id_min: 2
+  sv_match_dr: 0.4
+
+training:
+  seed: 42
+  train_frac: 0.70
+  val_frac: 0.15
+  batch_size: 1024
+  epochs: 25
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  hidden_dim: 128
+  dropout: 0.15

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.parquet
+data/*.root
+models/*.pt
+models/*.onnx
+.DS_Store

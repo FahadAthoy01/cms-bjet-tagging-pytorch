@@ -1,0 +1,27 @@
+{
+  "onnx_file_kb": 290.76,
+  "max_abs_diff": 3.5762786865234375e-07,
+  "benchmarks": [
+    {
+      "batch_size": 1,
+      "pytorch_cpu_ms": 0.0458,
+      "pytorch_mps_ms": 0.2756,
+      "onnx_cpu_ms": 0.0139,
+      "onnx_jets_per_sec": 71829.4
+    },
+    {
+      "batch_size": 256,
+      "pytorch_cpu_ms": 0.5968,
+      "pytorch_mps_ms": 0.3314,
+      "onnx_cpu_ms": 0.2995,
+      "onnx_jets_per_sec": 854862.0
+    },
+    {
+      "batch_size": 4096,
+      "pytorch_cpu_ms": 4.027,
+      "pytorch_mps_ms": 0.7619,
+      "onnx_cpu_ms": 4.0014,
+      "onnx_jets_per_sec": 1023648.8
+    }
+  ]
+}
